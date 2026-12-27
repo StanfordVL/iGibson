@@ -94,12 +94,12 @@ def main(selection="user", headless=False, short_exec=False):
             "category": "breakfast_table",
             "model": "1b4e6f9dd22a8c628ef9d976af675b86",
             "pos": (0.0, -0.2, 1.01),
-            "orn": (0, 0, 90),
+            "orn": (0, 0, np.pi / 2),
         },
         "table_2": {
             "category": "breakfast_table",
             "pos": (0.5, -2.0, 1.01),
-            "orn": (0, 0, 45),
+            "orn": (0, 0, np.pi / 4),
         },
     }
 
